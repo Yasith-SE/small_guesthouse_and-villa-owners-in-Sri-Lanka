@@ -1,0 +1,6 @@
+{
+  "name": "CeylonReply",
+  "description": "A simple mobile-first WhatsApp auto-reply helper for Sri Lankan guesthouses and villas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

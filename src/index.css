@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ceylon-canvas: #F6F7F4;
+  --color-ceylon-surface: #FFFFFF;
+  --color-ceylon-soft: #EEF1EC;
+  --color-ceylon-line: #DCE2DA;
+  --color-ceylon-ink: #16261E;
+  --color-ceylon-muted: #52635A;
+  --color-ceylon-green: #1D6F4E;
+  --color-ceylon-green-dark: #15553B;
+  --color-ceylon-green-tint: #E8F2ED;
+  --color-ceylon-amber: #9E6316;
+  --color-ceylon-amber-tint: #FBF3E6;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ceylon-canvas);
+    color: var(--color-ceylon-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-ceylon-canvas);
+    color: var(--color-ceylon-ink);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.whatsapp-wallpaper {
+  background-color: #EFEAE2;
+  background-image: radial-gradient(rgba(22, 38, 30, 0.055) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
